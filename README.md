@@ -100,12 +100,13 @@ model artefacts:
 - **Repartee**, a local interactive voice-conversation research MVP.
 - **Bouncer**, an Android live wallpaper maker project with configurable physics,
   two-stage calibration, frame-timing telemetry, and adaptive performance controls.
-- **AbletonOps**, an early-stage Ableton Move and Live knowledge and development
-  workspace with a source-checked house-groove lab spanning Move, Push 2
-  controlling Live 12 and Live 12; hardware guides; groove and bass-pattern
-  studies; and a staged roadmap for deterministic MIDI, Live Extensions, Max for
-  Live and controller experiments. The lab's original exercises are not yet
-  audition-tested, and the reserved SDK areas contain no runnable integration yet.
+- **AbletonOps**, an Ableton Move and Live knowledge and development workspace
+  with source-checked groove and Axiom Pro 49 HyperControl guides plus Articulation
+  Stepper, an inspectable Max for Live MIDI Effect prototype for stepping three
+  configurable keyswitch or CC articulations from relative encoder input. Twelve
+  automated test groups and isolated Max checks pass, and the corrected build opens
+  in standalone Max; Live retesting and Axiom hardware acceptance remain pending
+  after the initial build crashed Live.
 - **Codex Local Meter**, a local-first VS Code extension that preserves reported
   rate-limit identities, shows a rolling local token pace, and keeps session
   content on the user's machine; optional live account reads use Codex App
