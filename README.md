@@ -61,6 +61,15 @@ model artefacts:
   Wayland, with revisable IBus previews, configurable gesture controls, and a
   safe sole-physical-microphone fallback when no default source is configured;
   ordinary editor keys are held while dictation is active.
+- **SpeakAs**, a local-first macOS menu-bar MVP that uses Apple's on-device
+  Speech and Foundation Models to revise spoken or typed phrases into bullet,
+  prose, outline, action-item, or custom documents. It preserves untouched
+  material, supports local undo and clipboard copy, and fails closed when
+  experimental plain-text insertion detects changed focus or content. Sessions
+  are memory-only by default; an explicitly enabled development build can log
+  recognised speech segments locally. There is no cloud service, analytics,
+  installer, notarised release, or update mechanism, and interactive acceptance
+  checks remain pending.
 - **Grab**, a GNOME Wayland screenshot and GIF capture tool with clipboard,
   editing, and optional local-save workflows.
 - **FollowScript**, a native iPhone speech-following teleprompter with bounded

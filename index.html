@@ -109,6 +109,10 @@
         </div>
         <ol class="activity-list">
           <li>
+            <time datetime="2026-12-02">Dec 2</time>
+            <span>SpeakAs on-device speech revision, structured formats, and fail-closed text insertion</span>
+          </li>
+          <li>
             <time datetime="2026-11-22">Nov 22</time>
             <span>AbletonOps Articulation Stepper prototype with 12 automated test groups and isolated Max checks</span>
           </li>
@@ -123,10 +127,6 @@
           <li>
             <time datetime="2026-10-18">Oct 18</time>
             <span>Noteboard response profiles, provenance-aware web research and bounded document inputs</span>
-          </li>
-          <li>
-            <time datetime="2026-10-16">Oct 16</time>
-            <span>SafeSet local review and redaction for long-form workbook responses with identifier checks</span>
           </li>
         </ol>
       </section>
@@ -425,6 +425,33 @@
             <div class="card-links">
               <a href="https://github.com/ozyjay/SpeakText">GitHub</a>
               <a href="https://github.com/ozyjay/SpeakText/issues">Issues</a>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <p class="status">macOS MVP / on-device speech revision</p>
+            <h3>SpeakAs</h3>
+            <p>
+              A local-first menu-bar app that turns spoken or typed phrases into
+              a revisable living document using Apple's on-device Speech and
+              Foundation Models. It preserves untouched material while applying
+              grounded additions, replacements, and removals across bullet,
+              prose, outline, action-item, and custom formats. Experimental
+              plain-text insertion fails closed if focus or expected content
+              changes. MVP1 is source-built and ad-hoc signed, with no cloud
+              service or analytics; interactive microphone, model-quality,
+              shortcut, and cross-app acceptance checks remain pending.
+            </p>
+            <div class="meta-list" aria-label="SpeakAs highlights">
+              <span>Swift</span>
+              <span>macOS 26+</span>
+              <span>On-device models</span>
+              <span>Fail-closed insertion</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/ozyjay/SpeakAs">GitHub</a>
+              <a href="https://github.com/ozyjay/SpeakAs/blob/main/docs/ARCHITECTURE.md">Architecture</a>
+              <a href="https://github.com/ozyjay/SpeakAs/issues">Issues</a>
             </div>
           </article>
 

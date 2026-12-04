@@ -28,7 +28,7 @@
     <main class="content-page">
       <p class="eyebrow">Privacy</p>
       <h1>Privacy policy.</h1>
-      <p>Last updated: 23 October 2026</p>
+      <p>Last updated: 4 December 2026</p>
 
       <section>
         <h2>Overview</h2>
@@ -110,6 +110,32 @@
           diagnostic logs are never uploaded automatically and exclude prompts,
           responses, attached files, credentials, account identities, raw errors
           and URLs.
+        </p>
+      </section>
+
+      <section>
+        <h2>SpeakAs</h2>
+        <p>
+          SpeakAs requires on-device speech recognition for the selected locale
+          and uses Apple's local system language model. It has no cloud service,
+          analytics, account, API key, or external model download. Captured
+          phrases and generated documents stay in process memory unless you copy
+          or insert them. By default, sessions are not persisted.
+        </p>
+        <p>
+          Experimental text insertion is opt-in and uses macOS Accessibility.
+          It stops rather than writing when focus, the selected range, or the
+          expected document content changes. Normal diagnostic logs record local
+          state changes and numeric errors without transcripts, generated text,
+          target document content, or clipboard content.
+        </p>
+        <p>
+          A development build can explicitly enable local dictation logging for
+          testing. This appends timestamped recognised speech segments, but not
+          audio or typed input, to
+          <code>~/Library/Logs/SpeakAs/Dictation.log</code>. Rebuilding without
+          that option stops new entries; existing entries remain until you
+          delete the file.
         </p>
       </section>
 
