@@ -110,12 +110,12 @@ model artefacts:
 - **Bouncer**, an Android live wallpaper maker project with configurable physics,
   two-stage calibration, frame-timing telemetry, and adaptive performance controls.
 - **AbletonOps**, an Ableton Move and Live knowledge and development workspace
-  with source-checked groove and Axiom Pro 49 HyperControl guides plus Articulation
-  Stepper, an inspectable Max for Live MIDI Effect prototype for stepping three
-  configurable keyswitch or CC articulations from relative encoder input. Twelve
-  automated test groups and isolated Max checks pass, and the corrected build opens
-  in standalone Max; Live retesting and Axiom hardware acceptance remain pending
-  after the initial build crashed Live.
+  with source-checked groove and Axiom Pro 49 HyperControl guides, Articulation
+  Stepper, and released Windows tools. LiveControl 0.3.0 provides verified MIDI,
+  Arrangement, envelope, and warp-marker workflows for open Live 12.4.16 Sets;
+  LiveOps 0.2.0 inventories libraries and saved Sets and provides guarded Project,
+  Set, sample, preset, and Main WAV operations. A checksum-verifying installer
+  installs both wheels.
 - **Codex Local Meter**, a local-first VS Code extension that preserves reported
   rate-limit identities, shows a rolling local token pace, and keeps session
   content on the user's machine; optional live account reads use Codex App
@@ -123,8 +123,9 @@ model artefacts:
 - **Codex Local Meter App**, a native macOS menu bar companion that separates
   reported rate limits from fixed-window local activity estimates and keeps
   live account reads optional.
-- **System Usage Monitor**, a GNOME extension for Framework Desktop and Fedora
-  with local sensor history plus optional Auto-Powersaver modes and diagnostics.
+- **System Usage Monitor**, a GNOME extension for Framework Desktop on Fedora
+  44 and 45, targeting GNOME Shell 50 and 51, with local sensor history plus
+  optional Auto-Powersaver modes and diagnostics.
 - **HuggingFacePull**, a local desktop, web, and CLI model snapshot manager with
   grouped model families, cache-aware removal, and optional Xet transfers.
 
