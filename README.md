@@ -30,9 +30,18 @@ model artefacts:
 - **Noteboard**, a local-first Electron research prototype for branching inquiry,
   Board-level response profiles, editable Markdown synthesis with source links,
   SQLite Board storage, local Ollama, and optional ChatGPT plan usage with
-  provenance-aware web research and bounded document inputs. macOS credentials
-  use Touch ID or password-protected Keychain storage; local diagnostics exclude
+  provenance-aware web research and bounded document inputs. Conversation follows
+  a selected ancestral path and optional EffortReview uses local rules or an
+  explicitly selected Ollama or ChatGPT assessor to recommend a model-advertised
+  reasoning level while preserving the user's decision. macOS credentials use
+  Touch ID or password-protected Keychain storage; local diagnostics exclude
   conversation, attachment and account content.
+- **Conatus**, an independent VS Code preview that keeps conversational Guide and
+  task-focused Codex Work side by side with reviewed context handovers. Effort
+  Check uses local rules by default with optional Apple Foundation Models, Ollama,
+  or ChatGPT assessors. Supervised automation maintains evidence-bearing milestone
+  plans and can run successive verified steps or create local commits restricted
+  to verified Work patches; it never pushes.
 - **ModelDeck**, a local runtime manager and stable capability gateway with
   versioned Routing Profiles, manifest-approved Qwen3.5 GGUF/Vulkan candidates,
   reviewed Qwen3.8 runtime paths, tool-calling Qwen3.5 and Gemma 4 routes, Live
@@ -111,11 +120,12 @@ model artefacts:
   two-stage calibration, frame-timing telemetry, and adaptive performance controls.
 - **AbletonOps**, an Ableton Move and Live knowledge and development workspace
   with source-checked groove and Axiom Pro 49 HyperControl guides, Articulation
-  Stepper, and released Windows tools. LiveControl 0.3.0 provides verified MIDI,
-  Arrangement, envelope, and warp-marker workflows for open Live 12.4.16 Sets;
-  LiveOps 0.2.0 inventories libraries and saved Sets and provides guarded Project,
-  Set, sample, preset, and Main WAV operations. A checksum-verifying installer
-  installs both wheels.
+  Stepper, and released Windows tools. LiveControl 0.5.0 provides verified MIDI,
+  Arrangement, envelope, warp-marker, nested rack, chain, and drum-pad workflows
+  for open Live 12.4.16 Sets. LiveOps 0.3.0 inventories libraries and saved Sets
+  and provides guarded Project, Set, sample, preset, and Main WAV operations with
+  durable recovery evidence. A replay-only harness scores small-model agent
+  competency without operating Live.
 - **Codex Local Meter**, a local-first VS Code extension that preserves reported
   rate-limit identities, shows a rolling local token pace, and keeps session
   content on the user's machine; optional live account reads use Codex App

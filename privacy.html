@@ -28,7 +28,7 @@
     <main class="content-page">
       <p class="eyebrow">Privacy</p>
       <h1>Privacy policy.</h1>
-      <p>Last updated: 4 December 2026</p>
+      <p>Last updated: 18 December 2026</p>
 
       <section>
         <h2>Overview</h2>
@@ -110,6 +110,36 @@
           diagnostic logs are never uploaded automatically and exclude prompts,
           responses, attached files, credentials, account identities, raw errors
           and URLs.
+        </p>
+        <p>
+          EffortReview uses local deterministic rules by default. Choosing an
+          Ollama or ChatGPT assessor sends the current prompt and selected task
+          type to that assessor as a separate action from generating an answer.
+          Ollama stays on the loopback connection. ChatGPT assessments use the
+          selected plan account with storage disabled for the request.
+        </p>
+      </section>
+
+      <section>
+        <h2>Conatus</h2>
+        <p>
+          Conatus has no publisher-operated backend or analytics. Local Effort
+          Check rules are the default; optional Apple Foundation Models and
+          Ollama checks run on the user's computer. ChatGPT Guide, remote effort
+          checks, and Codex Work can send prompts, approved context, and authorised
+          workspace or tool data through their respective providers as described
+          in the project's privacy notice. ChatGPT Guide starts with web search
+          enabled, while workspace reads require separate approval for a trusted
+          local folder.
+        </p>
+        <p>
+          Guide and Work histories, attachments, links, settings, and task
+          journals are stored in VS Code workspace state until cleared. Usage
+          metrics stay in memory unless the user enables bounded local retention.
+          Milestone plans are Markdown files in <code>docs/plans/</code> and can
+          retain goals, evidence, file paths, and review findings after conversation
+          history is cleared. Optional milestone commits are local; Conatus never
+          pushes them. Review plans and histories before sharing a repository.
         </p>
       </section>
 
