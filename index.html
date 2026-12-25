@@ -109,24 +109,20 @@
         </div>
         <ol class="activity-list">
           <li>
+            <time datetime="2026-12-25">Dec 25</time>
+            <span>AbletonOps releases verified Session clip bounce workflows and optional local audio analysis</span>
+          </li>
+          <li>
+            <time datetime="2026-12-24">Dec 24</time>
+            <span>Conatus brings Guide and Work into one conversation with model and effort suggestions</span>
+          </li>
+          <li>
             <time datetime="2026-12-24">Dec 24</time>
             <span>Codex Local Meter 0.4.1 is available on the VS Code Marketplace</span>
           </li>
           <li>
-            <time datetime="2026-12-18">Dec 18</time>
-            <span>Conatus combines conversational Guide and Codex Work with supervised milestone automation</span>
-          </li>
-          <li>
-            <time datetime="2026-12-17">Dec 17</time>
-            <span>AbletonOps LiveControl 0.5.0 adds nested rack, chain, and drum-pad inspection</span>
-          </li>
-          <li>
             <time datetime="2026-12-12">Dec 12</time>
             <span>Noteboard Conversation view and optional model-aware EffortReview</span>
-          </li>
-          <li>
-            <time datetime="2026-12-12">Dec 12</time>
-            <span>AbletonOps LiveControl 0.4.0 and LiveOps 0.3.0 harden previews, receipts, and recovery</span>
           </li>
           <li>
             <time datetime="2026-12-05">Dec 5</time>
@@ -252,22 +248,20 @@
             <p class="status">VS Code preview / conversational guide and coding workbench</p>
             <h3>Conatus</h3>
             <p>
-              An independent VS Code extension that keeps a conversational Guide
-              beside task-focused Codex Work, with explicit, reviewed context
-              handovers and an optional split view. Effort Check recommends
-              model-supported reasoning levels through local rules by default,
-              with opt-in Apple Foundation Models, Ollama, or ChatGPT assessors.
-              Supervised automation can maintain evidence-bearing milestone plans,
-              review each Work result, run successive verified steps, and
-              optionally make local commits restricted to verified Work patches.
-              It never pushes. Provider, web-search, workspace-read, history, and
-              usage-retention controls remain visible to the user.
+              An independent VS Code preview for talking through a task in Guide
+              and implementing it with Codex in Work, now in one conversation.
+              Effort Check uses local rules by default; optional Apple Foundation
+              Models, Ollama, or ChatGPT checks can suggest a model and reasoning
+              effort. Ollama supports automatic Qwen4 profiles and opt-in public
+              search through SearXNG. Guide can propose text-file changes in a
+              trusted workspace; each change needs approval after a local diff
+              preview.
             </p>
             <div class="meta-list" aria-label="Conatus highlights">
               <span>VS Code</span>
               <span>Guide + Work</span>
               <span>Effort Check</span>
-              <span>Local milestone plans</span>
+              <span>Local Qwen4 profiles</span>
             </div>
             <div class="card-links">
               <a href="https://github.com/ozyjay/Conatus">GitHub</a>
@@ -795,20 +789,19 @@
             <p>
               A source-conscious workspace for Ableton Move and Live guidance,
               with separately released Windows tools for inspectable operations.
-              LiveControl 0.5.0 inspects and edits open Live 12.4.16 Sets through
-              loopback AbletonOSC, including verified MIDI, Arrangement, envelope,
-              warp-marker, nested rack, chain, and drum-pad workflows. LiveOps
-              0.3.0 inventories libraries and saved Sets and guards Project, Set,
-              sample, preset, and Main WAV operations with durable recovery
-              evidence. A replay-only competency harness scores small-model agent
-              grounding, tool use, and recovery without operating Live. The
-              workspace also includes Articulation Stepper and source-checked
+              LiveControl 0.9.0 inspects and edits open Live 12.4.16 Sets through
+              loopback AbletonOSC, with guarded Session MIDI and Arrangement
+              edits. LiveOps 0.8.0 adds verified Session clip bounce workflows
+              and optional local Ollama analysis of the resulting WAV. It also
+              supports edits in saved Set copies and verification of named
+              Arrangement stem exports. The workspace includes Articulation
+              Stepper, a small-model evaluation harness, and source-checked
               production and hardware guides.
             </p>
             <div class="card-links">
               <a href="https://github.com/ozyjay/AbletonOps">GitHub</a>
-              <a href="https://github.com/ozyjay/AbletonOps/releases/tag/livecontrol-v0.5.0">LiveControl 0.5.0</a>
-              <a href="https://github.com/ozyjay/AbletonOps/releases/tag/liveops-v0.3.0">LiveOps 0.3.0</a>
+              <a href="https://github.com/ozyjay/AbletonOps/releases/tag/livecontrol-v0.9.0">LiveControl 0.9.0</a>
+              <a href="https://github.com/ozyjay/AbletonOps/releases/tag/liveops-v0.8.0">LiveOps 0.8.0</a>
               <a href="https://github.com/ozyjay/AbletonOps/blob/main/docs/development/agent-competency-benchmark.md">Agent benchmark</a>
               <a href="https://github.com/ozyjay/AbletonOps/issues">Issues</a>
             </div>
@@ -820,7 +813,8 @@
             <p>
               A local-first status-bar extension that reads Codex session files,
               shows reported rate limits and a rolling 15-minute token pace, and
-              keeps session content on the device. Optional live account reads
+              excludes sessions recorded with an Ollama provider. Session content
+              stays on the device. Optional live account reads
               use the locally installed Codex App Server without starting a model
               turn or sending session content.
             </p>

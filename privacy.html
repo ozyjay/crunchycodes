@@ -28,7 +28,7 @@
     <main class="content-page">
       <p class="eyebrow">Privacy</p>
       <h1>Privacy policy.</h1>
-      <p>Last updated: 18 December 2026</p>
+      <p>Last updated: 25 December 2026</p>
 
       <section>
         <h2>Overview</h2>
@@ -123,23 +123,28 @@
       <section>
         <h2>Conatus</h2>
         <p>
-          Conatus has no publisher-operated backend or analytics. Local Effort
-          Check rules are the default; optional Apple Foundation Models and
-          Ollama checks run on the user's computer. ChatGPT Guide, remote effort
-          checks, and Codex Work can send prompts, approved context, and authorised
-          workspace or tool data through their respective providers as described
-          in the project's privacy notice. ChatGPT Guide starts with web search
-          enabled, while workspace reads require separate approval for a trusted
-          local folder.
+          Conatus has no publisher-operated backend or analytics. Effort Check
+          uses local rules by default; optional Apple Foundation Models and
+          Ollama checks run on your device. When you switch modes, requests can
+          carry context from the shared conversation, including earlier exchanges
+          from the other mode. Sent images and permitted workspace or tool data
+          can also reach the selected provider.
         </p>
         <p>
-          Guide and Work histories, attachments, links, settings, and task
-          journals are stored in VS Code workspace state until cleared. Usage
-          metrics stay in memory unless the user enables bounded local retention.
-          Milestone plans are Markdown files in <code>docs/plans/</code> and can
-          retain goals, evidence, file paths, and review findings after conversation
-          history is cleared. Optional milestone commits are local; Conatus never
-          pushes them. Review plans and histories before sharing a repository.
+          ChatGPT Guide starts with web search enabled. In the optional Ollama
+          Qwen4 mode, public search starts off. If enabled and explicitly
+          requested, Conatus sends a query derived from the current draft to
+          local SearXNG, which forwards search terms to upstream engines.
+          Workspace access requires permission, and each Guide file change
+          requires separate approval in VS Code.
+        </p>
+        <p>
+          Conversation history stays in VS Code workspace storage until cleared.
+          Clearing it does not delete separate Codex threads or data already sent
+          to providers. Usage metrics stay in memory unless you enable local
+          retention. See the
+          <a href="https://github.com/ozyjay/Conatus/blob/main/PRIVACY.md">Conatus privacy notice</a>
+          for details.
         </p>
       </section>
 
